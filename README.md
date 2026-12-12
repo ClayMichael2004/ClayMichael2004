@@ -29,7 +29,7 @@ type Engineer struct {
 var clay = Engineer{
 	Name:       "Michael Clay",
 	Focus:      []string{"Backend Engineering", "Web Systems", "Machine Learning"},
-	Coding in:  "Go (Golang)",
+	Learning:   "Go (Golang)",
 	OpenTo:     "High-impact collaboration with engineers and teams",
 	AskMeAbout: "Anything tech",
 }
@@ -49,9 +49,9 @@ var clay = Engineer{
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ClayMichael2004/ClayMichael2004/output/tetris-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ClayMichael2004/ClayMichael2004/output/tetris-contribution-graph.svg">
-    <img alt="Tetris contribution graph" src="https://raw.githubusercontent.com/ClayMichael2004/ClayMichael2004/output/tetris-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.pumbas.net/api/contributions/ClayMichael2004?days=30&colour=58a6ff&bgColour=0d1117&dotColour=c9d1d9&borderRadius=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.pumbas.net/api/contributions/ClayMichael2004?days=30&colour=0969da&bgColour=f6f8fa&dotColour=24292f&borderRadius=6">
+    <img width="82%" alt="30-Day Commit Velocity Waveform" src="https://github.pumbas.net/api/contributions/ClayMichael2004?days=30&colour=58a6ff&bgColour=0d1117&dotColour=c9d1d9&borderRadius=6">
   </picture>
 </p>
 
